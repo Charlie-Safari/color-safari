@@ -4,7 +4,8 @@ const categories = {
   animals: { title: 'Animals', headline: 'Stay curious.<br>Go a little <em>wild.</em>', description: 'Meet the creatures that make our world wonderful. A collection inspired by animals, nature, and the places they call home.', color: 'green' },
   places: { title: 'Places', headline: 'Pack your pencils.<br>See the <em>world.</em>', description: 'Discover somewhere new without leaving your favorite chair. Explore places around the world through color and imagination.', color: 'blue' },
   spiritual: { title: 'Spiritual', headline: 'A quiet moment.<br>A deeper <em>journey.</em>', description: 'Coloring books inspired by religion, faith, and spiritual traditions. Space to slow down, reflect, and explore meaningful stories and symbols.', color: 'lilac' },
-  adventures: { title: 'Adventures', headline: 'Follow a whim.<br>Find the <em>wonder.</em>', description: 'For the ideas that don’t fit into one little box. Unexpected worlds, playful discoveries, and whatever adventure comes next.', color: 'peach' }
+  adventures: { title: 'Adventures', headline: 'Follow a whim.<br>Find the <em>wonder.</em>', description: 'For the ideas that don’t fit into one little box. Unexpected worlds, playful discoveries, and whatever adventure comes next.', color: 'peach' },
+  heritage: { title: 'Heritage', headline: 'Every place.<br>Its own <em>story.</em>', description: 'Explore the people, places, traditions, and natural history that make a region its own. Discover a different heritage on every page, or spend a whole book exploring one region.', color: 'mint' }
 };
 const $ = (id) => document.getElementById(id);
 const heroTitle = $('hero-title');

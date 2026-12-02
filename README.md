@@ -20,7 +20,10 @@ The build writes the static website into `dist/`.
 
 ## Website
 
-- Home, Stories, Puzzles, Animals, Places, Spiritual, and Adventures.
+- Home and seven collections: Stories, Puzzles, Animals, Places, Spiritual, Adventures, and Heritage.
+- Heritage explores a region’s people, places, traditions, and natural history, with room for samplers and books focused on one region.
+- The chosen full-spectrum Color Safari wordmark appears in the header, footer, browser icon, and social preview. Its source image lives in `assets/color-safari-logo.png` and is included in the build.
+- The website uses a bright white base, rainbow collection colors, and violet accents inspired by the logo.
 - Every collection is coming soon. No books, prices, release dates, or availability are invented.
 - Category navigation uses URL hashes, supports direct links and browser back/forward.
 - Charlie Safari appears as an original SVG cartoon guide and a hidden explorer in the hero illustration.
