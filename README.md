@@ -23,14 +23,24 @@ The build writes the static website into `dist/`.
 - Home and seven collections: Stories, Puzzles, Animals, Places, Spiritual, Adventures, and Heritage.
 - Heritage explores a region’s people, places, traditions, and natural history, with room for samplers and books focused on one region.
 - The chosen full-spectrum Color Safari wordmark appears in the header, footer, browser icon, and social preview. Its source image lives in `assets/color-safari-logo.png` and is included in the build.
-- The website uses a bright white base, rainbow collection colors, and violet accents inspired by the logo.
+- The website is an illustrated coloring-book world: a full-width jungle, handwritten notes, a winding seven-trail map, a taped-in Charlie illustration, and an open-book spread for the paper + digital concept. Bright white paper keeps the colorful artwork readable.
+- The jungle color reveal works with the range slider, keyboard, or draggable pencil marker. Both illustration layers share the same dimensions and remain uncropped on mobile.
 - Every collection is coming soon. No books, prices, release dates, or availability are invented.
+- The “One book. More ways to color.” section introduces the planned Amazon purchase → included unlock code → matching digital copy concept. Readers will be able to print pages at home or color, erase, and redraw in a future Color Safari app. The section is promotional only; books, digital access, and the app are marked coming soon.
 - Category navigation uses URL hashes, supports direct links and browser back/forward.
-- Charlie Safari appears as an original SVG cartoon guide and a hidden explorer in the hero illustration.
+- Charlie follows the user-supplied character concept: wide safari hat, curls, vest, Colorado patch, and bracelets. Find him beside the waterfall or use the hint; his guide supports Escape and restores focus.
 - Accessible navigation, keyboard-operable guide, mobile layout, and reduced-motion support.
 - No checkout, mailing list, tracking, cookies, database, or environment secrets.
 - Fonts are loaded from Google Fonts with local fallbacks.
 - All website illustrations are concept artwork, not previews of a finished book.
+
+## Illustration assets
+
+- `assets/jungle-world.png`: 1536 × 1024 colored-pencil jungle, generated with built-in imagegen using the supplied Charlie character reference.
+- `assets/jungle-world-lineart.png`: matching 1536 × 1024 coloring-page edit for the reveal interaction, generated with built-in imagegen.
+- `assets/charlie-concept.png`: the user-supplied Charlie illustration, copied intact into the project.
+- `output/design/jungle-world-prompt.txt` and `output/design/jungle-world-lineart-prompt.txt`: the full generation prompts. These are source documentation, outside the deployed assets.
+- `assets/color-safari-logo.png`: the previously chosen rainbow wordmark, preserved intact.
 
 ## Deploy to Vercel
 
