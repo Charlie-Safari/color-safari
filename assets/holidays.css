@@ -1,0 +1,66 @@
+.holiday-calendar{--holiday-ink:var(--ink,#172621);color:var(--holiday-ink);max-width:1100px;margin-inline:auto;min-width:0}
+.holiday-calendar *{box-sizing:border-box}
+.holiday-intro{text-align:center;margin:0 auto 2rem;max-width:650px}
+.holiday-kicker{font:1.25rem/1.2 var(--hand,'Comic Sans MS',cursive);transform:rotate(-2deg);margin-bottom:.3rem}
+.holiday-wordart{display:flex;justify-content:center;gap:.015em;font:700 clamp(3rem,8vw,5.25rem)/1.1 var(--heading,'Trebuchet MS',sans-serif);margin-bottom:.65rem;letter-spacing:-.045em}
+.holiday-letter{display:inline-block;-webkit-text-stroke:1.6px var(--holiday-ink);paint-order:stroke fill;text-shadow:2px 3px 0 var(--holiday-ink);transform:rotate(-6deg)}
+.holiday-letter:nth-child(even){transform:rotate(5deg) translateY(.04em)}
+.holiday-letter-0,.holiday-letter-6{color:#ee879e}.holiday-letter-1,.holiday-letter-5{color:#f8bf50}.holiday-letter-2,.holiday-letter-7{color:#80bea0}.holiday-letter-3{color:#79bbdc}.holiday-letter-4{color:#ba9bd7}
+.holiday-intro>p:last-child{font:1.4rem/1.35 var(--hand,'Comic Sans MS',cursive)}
+.holiday-layout{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);align-items:start;gap:2rem;min-width:0}
+.holiday-sheet{background:rgba(255,254,242,.77);border:3px solid var(--holiday-ink);border-radius:10px 15px 9px 13px;box-shadow:5px 6px 0 rgba(23,38,33,.16);padding:0 1rem .75rem;min-width:0;position:relative}
+.holiday-binding{display:flex;justify-content:space-around;height:23px;margin:-12px .5rem 1rem;position:relative}
+.holiday-binding i{display:block;width:11px;height:27px;border:3px solid var(--holiday-ink);border-radius:9px;background:#b9d5cf;transform:rotate(-6deg)}
+.holiday-binding i:nth-child(even){transform:rotate(7deg);background:#d7c0df}
+.holiday-controls{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;gap:.4rem;align-items:center}
+.holiday-nav{width:44px;height:44px;border:2px solid var(--holiday-ink);border-radius:45% 52% 44% 51%;background:#ffe879;font:1rem/1 var(--hand,'Comic Sans MS',cursive);box-shadow:1px 2px 0 var(--holiday-ink)}
+.holiday-nav:hover{background:#f6bdd4;transform:rotate(-5deg)}
+.holiday-selectors{display:flex;justify-content:center;align-items:center;gap:.25rem;min-width:0;flex-wrap:wrap}
+.holiday-select-label{display:block;min-width:0;max-width:100%}
+.holiday-select{width:100%;max-width:100%;min-width:0;color:var(--holiday-ink);background:transparent;border:0;border-bottom:2px dashed currentColor;padding:.12rem .15rem;font:1.65rem/1.25 var(--hand,'Comic Sans MS',cursive);cursor:pointer;border-radius:0}
+.holiday-month-select{max-width:210px}.holiday-year-select{font-size:1.3rem;max-width:94px}
+.holiday-month-caption{display:flex;align-items:center;justify-content:space-between;gap:.4rem;flex-wrap:wrap;margin:.65rem .2rem .55rem}
+.holiday-tap-note{font:1.1rem/1.3 var(--hand,'Comic Sans MS',cursive);transform:rotate(-2deg)}
+.holiday-today{font:1.05rem/1.3 var(--hand,'Comic Sans MS',cursive);text-decoration:underline;text-underline-offset:3px;background:transparent;padding:.3rem .15rem;min-height:44px}
+.holiday-table{table-layout:fixed;width:100%;border-collapse:separate;border-spacing:3px;margin:0;padding:0}
+.holiday-table th{font:1.15rem/1.4 var(--hand,'Comic Sans MS',cursive);padding:.25rem 0 .4rem;text-align:center;overflow:hidden}
+.holiday-table th:nth-child(3n+1){color:#8f345d}.holiday-table th:nth-child(3n+2){color:#2d6f61}.holiday-table th:nth-child(3n){color:#5e4b91}
+.holiday-table abbr{text-decoration:none}
+.holiday-cell{padding:0;vertical-align:top;position:relative}
+.holiday-day{display:flex;width:100%;min-width:0;min-height:clamp(48px,5.3vw,66px);height:100%;align-items:flex-start;justify-content:center;position:relative;padding:.25rem 0 .95rem;background:transparent;border:1.5px solid #b3aa8e;border-radius:3px 5px 3px 6px;color:var(--holiday-ink);font:1.2rem/1.1 var(--hand,'Comic Sans MS',cursive);isolation:isolate}
+.holiday-day:hover{background:#fff1ba;border-color:var(--holiday-ink)}
+.holiday-day-marked{background:var(--holiday-tint,#ffe879);border:2px solid var(--holiday-ink);border-radius:9px 5px 11px 6px}
+.holiday-day-marked .holiday-day-number{font-weight:700}
+.holiday-day[aria-pressed=true]{outline:3px solid var(--holiday-ink);outline-offset:-1px;box-shadow:2px 3px 0 var(--holiday-ink);z-index:1}
+.holiday-day[aria-current=date] .holiday-day-number{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:2px}
+.holiday-day-icon{position:absolute;bottom:3px;width:19px!important;height:19px!important;stroke-width:3.3}
+.holiday-today-dot{width:5px;height:5px;border-radius:50%;background:#8f345d;position:absolute;right:3px;top:3px}
+.holiday-day-marked .holiday-today-dot{right:2px;top:2px}
+.holiday-calendar-key{display:flex;align-items:center;justify-content:center;gap:.4rem;font:.9rem/1.4 var(--hand,'Comic Sans MS',cursive);margin:.8rem 0 0;flex-wrap:wrap}
+.holiday-calendar-key>span:first-child{font-size:1.3rem}.holiday-key-dot{width:6px;height:6px;border-radius:50%;background:#8f345d;margin-left:.5rem}
+.holiday-discover{display:grid;gap:1.4rem;min-width:0}
+.holiday-detail{min-width:0}
+.holiday-celebration,.holiday-empty-detail{position:relative;padding:1.3rem 1.2rem 1.15rem;border:3px solid var(--holiday-ink);border-radius:36px 7px 30px 7px;background:rgba(255,254,242,.58);box-shadow:4px 5px 0 var(--holiday-tint,#d9c4f5);overflow-wrap:anywhere}
+.holiday-celebration-icon{width:68px;height:68px;display:grid;place-items:center;background:var(--holiday-tint,#ffe879);border:2px solid var(--holiday-ink);border-radius:48% 44% 50% 46%;transform:rotate(-8deg);margin:0 0 .75rem}
+.holiday-doodle{width:42px;height:42px;flex-shrink:0;display:block;max-width:100%;stroke:currentColor}
+.holiday-empty-detail>.holiday-doodle{margin:0 0 1rem;color:#6a4d89}
+.holiday-detail-date{font:1.1rem/1.4 var(--hand,'Comic Sans MS',cursive);margin:0 0 .25rem}
+.holiday-detail-title{font:2rem/1.1 var(--hand,'Comic Sans MS',cursive);margin:0 0 .65rem;color:var(--holiday-ink)}
+.holiday-scope{display:inline-block;font:.8rem/1.4 var(--sans,'Trebuchet MS',sans-serif);font-weight:800;margin:0 0 .7rem;padding:.3rem .5rem;background:var(--holiday-tint,#ffe879);border-radius:4px 7px 4px 8px}
+.holiday-description,.holiday-empty-detail>p:not([class]){font:1rem/1.6 var(--sans,'Trebuchet MS',sans-serif);margin:0}
+.holiday-coming-soon{font:1.3rem/1.3 var(--hand,'Comic Sans MS',cursive);margin:1rem 0 .7rem;transform:rotate(-2deg);text-decoration:underline;text-decoration-color:#b398c8;text-decoration-thickness:3px;text-underline-offset:4px}
+.holiday-source{font:.8rem/1.5 var(--sans,'Trebuchet MS',sans-serif);text-decoration:underline;text-underline-offset:3px;display:inline-block;color:#3d6054;max-width:100%}
+.holiday-picks-heading{font:1.55rem/1.2 var(--hand,'Comic Sans MS',cursive);margin:0 0 .65rem;transform:rotate(-2deg)}
+.holiday-pick{display:flex;align-items:center;gap:.7rem;text-align:left;width:100%;padding:.75rem;background:var(--holiday-tint,#ffe879);border:2px solid var(--holiday-ink);border-radius:6px 15px 7px 12px;box-shadow:2px 3px 0 rgba(23,38,33,.2);min-width:0}
+.holiday-pick:hover{transform:rotate(-1deg)}
+.holiday-pick[aria-pressed=true]{box-shadow:3px 4px 0 var(--holiday-ink)}
+.holiday-pick>span{min-width:0}.holiday-pick .holiday-doodle{width:34px;height:34px}
+.holiday-pick-date{display:block;font:.85rem/1.3 var(--sans,'Trebuchet MS',sans-serif)}
+.holiday-pick-name{display:block;font:1.35rem/1.15 var(--hand,'Comic Sans MS',cursive);margin-top:.15rem;overflow-wrap:anywhere}
+.holiday-footnote{font:.85rem/1.6 var(--sans,'Trebuchet MS',sans-serif);max-width:700px;margin:1.75rem auto 0;text-align:center;color:#48564f}
+.holiday-color-yellow{--holiday-tint:#ffe879}.holiday-color-pink{--holiday-tint:#f6bdd4}.holiday-color-lilac{--holiday-tint:#d9c4f5}.holiday-color-green{--holiday-tint:#bfe491}.holiday-color-peach{--holiday-tint:#ffd1aa}.holiday-color-blue{--holiday-tint:#b9e1f4}.holiday-color-mint{--holiday-tint:#abe5d3}
+.holiday-visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.holiday-calendar button:focus-visible,.holiday-calendar select:focus-visible,.holiday-calendar a:focus-visible{outline:3px solid #783bb2;outline-offset:3px;position:relative;z-index:2}
+@media(max-width:780px){.holiday-layout{grid-template-columns:minmax(0,1fr);gap:1.5rem;max-width:600px;margin-inline:auto}.holiday-discover{grid-template-columns:minmax(0,1fr)}.holiday-day{min-height:58px}.holiday-detail-title{font-size:1.85rem}.holiday-intro{margin-bottom:1.7rem}}
+@media(max-width:420px){.holiday-sheet{padding-inline:.4rem;border-width:2px;box-shadow:3px 4px 0 rgba(23,38,33,.16)}.holiday-controls{grid-template-columns:38px minmax(0,1fr) 38px;gap:.15rem}.holiday-nav{width:38px;height:44px}.holiday-selectors{gap:.15rem}.holiday-month-select{font-size:1.45rem;max-width:150px}.holiday-year-select{font-size:1.1rem;max-width:80px}.holiday-table{border-spacing:2px}.holiday-table th{font-size:.9rem}.holiday-day{min-height:50px;font-size:1.1rem}.holiday-day-icon{width:17px!important;height:17px!important;bottom:3px}.holiday-month-caption{margin-inline:.1rem;gap:.2rem}.holiday-tap-note{font-size:1rem}.holiday-today{font-size:1rem}.holiday-calendar-key{font-size:.8rem;gap:.25rem}.holiday-celebration,.holiday-empty-detail{padding:1rem}.holiday-footnote{font-size:.8rem}.holiday-intro>p:last-child{font-size:1.2rem}}
+@media(prefers-reduced-motion:reduce){.holiday-calendar *{scroll-behavior:auto}}

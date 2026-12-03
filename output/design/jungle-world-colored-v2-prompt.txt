@@ -1,0 +1,11 @@
+Generated with built-in image_gen, using jungle-world-lineart.png as the canonical drawing.
+
+Use case: precise-object-edit / coloring-page colorization.
+Colorize the supplied black-and-white jungle illustration. Preserve the EXACT existing drawing and every black ink mark, contour, shape, object location and silhouette. This is a coloring operation within existing boundaries, not a redesign. Do not redraw or move any line.
+
+Fill the ENTIRE scene with lively natural colored-pencil colors, INCLUDING ALL leaves, vines, flowers, butterflies, mountains and sky in the TOP LEFT corner. No unfinished/uncolored region in any corner. Lush emerald, grass green and yellow-green foliage, bright red/pink/purple flowers, blue/turquoise sky and flowing river, gray/lilac rocks, warm brown path and tree branches, yellow-orange toucan bill with dark blue/black wings. Keep Charlie's tan safari hat, long brown curls, cream shirt, khaki vest, small Colorado patch, bracelets, tan trousers and brown boots.
+
+CRITICAL: The cheetah cub's existing solid BLACK spots MUST remain exactly solid BLACK in their original positions and shapes. Its nose, eyes, mouth and ear outlines remain BLACK. Add warm golden/tawny coat color AROUND those black marks only. Never recolor spots tan/brown. All black markings across the entire scene remain BLACK.
+The waterfall and river must keep EVERY existing black wave/ripple contour and cascade line, unchanged and black; add blue/turquoise within the water shapes, and leave small foam highlights light. Do not turn black wave lines into white foam or replace the wave pattern with new lines. No shape morphing.
+
+White paper only in genuine paper gaps, clouds and foam highlights; full coverage of colored areas including the entire top-left canopy. Subtle colored-pencil grain inside fills, strong original black ink on top, same landscape 1536x1024 dimensions, no text or additional objects, no border, no crop.

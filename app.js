@@ -1,17 +1,24 @@
+import { mountAtlas } from './assets/atlas.js';
+import { mountHolidays } from './assets/holidays.js';
+import { mountCollection } from './assets/collections.js';
+
 const categories = {
-  stories: { title: 'Stories', description: 'Step inside a story you can make your own. Follow characters, discoveries, and unexpected turns, one coloring page at a time.' },
+  stories: { title: 'Stories', description: 'Different plots. The same familiar characters. Meet the cast and explore each character’s collection of stories.' },
   puzzles: { title: 'Puzzles', description: 'For curious minds and colorful solutions. Explore coloring books with puzzles, hidden discoveries, and little mysteries woven into the pages.' },
-  animals: { title: 'Animals', description: 'Meet the creatures that make our world wonderful. Explore wildlife, pets, habitats, and the places they call home.' },
-  places: { title: 'Places', description: 'Pack your pencils and discover somewhere new. Explore places around the world through their landscapes, landmarks, and everyday details.' },
+  animals: { title: 'Animals', description: 'Open the atlas and choose a continent, then meet the animals in their example habitats. Or choose an animal directly.' },
+  places: { title: 'Places', description: 'Let the atlas be your starting point. Choose a continent and explore the places, landmarks, and landscapes waiting to be colored.' },
+  holidays: { title: 'Holidays', description: 'A little celebration in every month. Browse the calendar for holiday and observance themes, starting with your current month.' },
   spiritual: { title: 'Spiritual', description: 'Coloring books inspired by religion, faith, and spiritual traditions. A little space to slow down, reflect, and explore meaningful stories and symbols.' },
-  adventures: { title: 'Adventures', description: 'Follow a whim into unexpected worlds. From imaginary places to discoveries beyond the everyday, there is always another adventure to color.' },
+  adventures: { title: 'Adventures', description: 'Our advanced find-Charlie collection. Every book sends you searching for Charlie in wonderfully crowded jungle illustrations, packed with tiny details.' },
+  party: { title: 'Party', description: 'A different kind of colorful adventure: electronic-music energy, black-light-inspired designs, and groovy psychedelic patterns.' },
   heritage: { title: 'Heritage', description: 'Explore the people, places, traditions, and natural history that make a region its own. Discover a different heritage on every page, or spend a whole book exploring one region.' }
 };
 const $ = id => document.getElementById(id);
-const homeTitle = 'Color Safari — A whole world. Your colors.';
+const homeTitle = 'Color Safari';
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 let returnFocus;
 let charlieFound = false;
+let unmountCategory = () => {};
 
 function closeMenu(restoreFocus = false) {
   const focusWasInside = $('navigation').contains(document.activeElement);
@@ -23,13 +30,16 @@ function closeMenu(restoreFocus = false) {
 function route() {
   const key = location.hash.slice(1).toLowerCase();
   // These are destinations within the current page, including a selected trail.
-  if (['collections', 'more-ways', 'charlie', 'main'].includes(key)) return;
+  if (['collections', 'more-ways', 'charlie', 'main', 'jungle-scene'].includes(key)) return;
   const category = Object.hasOwn(categories, key) ? categories[key] : undefined;
   const active = category ? key : 'home';
   document.querySelectorAll('#navigation a, [data-category]').forEach(link => {
     if (link.hash === `#${active}`) link.setAttribute('aria-current', 'page');
     else link.removeAttribute('aria-current');
   });
+  unmountCategory();
+  unmountCategory = () => {};
+  $('category-explorer').replaceChildren();
   $('category-detail').hidden = !category;
   document.title = category ? `${category.title} — Coming soon | Color Safari` : homeTitle;
   closeMenu();
@@ -37,7 +47,14 @@ function route() {
     $('category-title').textContent = category.title;
     $('category-description').textContent = category.description;
     $('category-illustration').firstElementChild.setAttribute('href', `#${active}`);
-    $('category-detail').className = `category-detail ${active}`;
+    $('category-detail').className = `category-detail category-${active}`;
+    const host = $('category-explorer');
+    const cleanup = ['animals', 'places'].includes(active)
+      ? mountAtlas(host, {mode: active})
+      : active === 'holidays'
+        ? mountHolidays(host)
+        : mountCollection(host, {category: active});
+    if (typeof cleanup === 'function') unmountCategory = cleanup;
     requestAnimationFrame(() => {
       $('category-detail').scrollIntoView({ behavior: reduceMotion.matches ? 'auto' : 'smooth', block: 'start' });
       $('category-title').focus({ preventScroll: true });
@@ -92,10 +109,10 @@ function showGuide(found = false) {
   returnFocus = document.activeElement;
   $('guide-panel').hidden = false;
   $('guide-toggle').setAttribute('aria-expanded', 'true');
-  $('guide-title').textContent = found ? 'You found me!' : 'Hey, explorer!';
+  $('guide-title').textContent = found ? 'You found me!' : 'Hi, I’m Charlie!';
   $('guide-message').textContent = found
     ? 'Sharp eyes! I was peeking around that big leaf. I’ll be hiding somewhere in every Color Safari book. There’s always more to discover.'
-    : 'Pick a trail and follow your curiosity. The books are coming soon, and you can already explore our little world.';
+    : 'I’m your explorer and hide-and-seek companion. Follow a trail to discover our coming-soon collections, or use the hint to find me in the jungle.';
   $('guide-close').focus();
 }
 function closeGuide(restoreFocus = true) {

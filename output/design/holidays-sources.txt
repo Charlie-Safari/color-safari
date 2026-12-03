@@ -1,0 +1,83 @@
+COLOR SAFARI — HOLIDAYS CALENDAR SOURCES
+Date verified: December 2, 2026
+
+The module uses fixed Gregorian celebration dates, plus a calculated fourth
+Thursday for U.S. Thanksgiving. These are celebration dates, not substituted
+weekday dates used for government office closures. The calendar opens using the
+visitor's browser-local current month/year. Sunday begins the displayed week.
+
+JANUARY 1 — New Year's Day
+U.S. Office of Personnel Management, What are Federal holidays?
+https://www.opm.gov/frequently-asked-questions/pay-and-leave-faq/pay-administration/what-are-federal-holidays
+OPM explicitly identifies New Year's Day as January 1. The calendar identifies
+its Gregorian-calendar scope, without claiming every culture uses this New Year.
+
+FEBRUARY 14 — Valentine's Day
+Library of Congress, Today in History — February 14
+https://www.loc.gov/item/today-in-history/february-14/
+Describes exchanging cards, flowers and candy on February 14 in the U.S.
+
+MARCH 8 — International Women's Day
+United Nations, International Women's Day
+https://www.un.org/en/observances/womens-day
+United Nations, Gender Equality (confirms annual March 8 date)
+https://www.un.org/en/node/118233
+
+APRIL 22 — Earth Day
+EARTHDAY.ORG, The History of Earth Day
+https://www.earthday.org/history/
+Organizer identifies the annual April 22 observance.
+
+MAY 15 — International Day of Families
+United Nations, International Day of Families
+https://www.un.org/en/events/familyday/index.shtml
+Confirms the General Assembly's decision that May 15 of every year is observed.
+
+JUNE 8 — World Oceans Day
+UNESCO, World Oceans Day
+https://www.unesco.org/en/days/oceans
+Identifies the annual June 8 observance.
+
+JULY 30 — International Day of Friendship
+United Nations, International Day of Friendship
+https://www.un.org/en/observances/friendship-day
+United Nations General Assembly Resolution 65/275, paragraph 1
+https://documents.un.org/api/symbol/access?l=en&s=A%2FRES%2F65%2F275&t=pdf
+Official resolution designates July 30; customs and circumstances are local.
+
+AUGUST 12 — International Youth Day
+United Nations Department of Economic and Social Affairs
+https://www.un.org/development/desa/youth/what-we-do-/international-youth-day.html
+States International Youth Day is commemorated every year on August 12.
+
+SEPTEMBER 21 — International Day of Peace
+United Nations, International Day of Peace
+https://www.un.org/en/events/peaceday/
+United Nations General Assembly Resolution 55/282, paragraph 1
+https://documents.un.org/api/symbol/access?l=en&s=A%2FRES%2F55%2F282&t=pdf
+Official resolution establishes September 21 as the annual date.
+
+OCTOBER 31 — Halloween
+Library of Congress, Today in History — October 31
+https://www.loc.gov/item/today-in-history/october-31/
+Describes costumes, trick-or-treating and other U.S. traditions on October 31.
+
+NOVEMBER, FOURTH THURSDAY — Thanksgiving (United States)
+U.S. Office of Personnel Management, What are Federal holidays?
+https://www.opm.gov/frequently-asked-questions/pay-and-leave-faq/pay-administration/what-are-federal-holidays
+Date rule is calculated for the selected year, never fixed to a date in November.
+The label explicitly says United States; Canadian Thanksgiving is not inferred.
+
+DECEMBER 25 — Christmas (December 25 observance)
+U.S. Office of Personnel Management, What are Federal holidays?
+https://www.opm.gov/frequently-asked-questions/pay-and-leave-faq/pay-administration/what-are-federal-holidays
+OPM confirms December 25 as Christmas Day in its holiday-date list. The component
+explicitly labels this December 25 observance, rather than applying it to every
+Christian tradition.
+
+CONTENT BOUNDARY
+This is a starter collection of twelve established celebrations/observances,
+one for every month, not a complete worldwide holiday calendar. No fabricated
+book titles or available books are presented. Each detail says "Book ideas coming
+soon". Movable religious holidays such as Diwali, Eid, and Hanukkah are omitted
+until a reliable year-specific date source is integrated.
